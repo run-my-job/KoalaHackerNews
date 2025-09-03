@@ -1,12 +1,10 @@
 name: Checking and testing
 
-on:
-  push:
-  pull_request:
+on: push
 
 jobs:
   type_check:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     strategy:
       matrix:
         python-version: ["3.10"]
